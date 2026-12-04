@@ -5,9 +5,8 @@ plugins {
 
 android {
     namespace = "io.github.vankorno.txtfieldtest"
-    compileSdk {
-        version = release(37)
-    }
+    compileSdk = 37
+    compileSdkMinor = 1
     
     defaultConfig {
         applicationId = "io.github.vankorno.txtfieldtest"

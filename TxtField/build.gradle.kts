@@ -7,9 +7,8 @@ plugins {
 
 android {
     namespace = "io.github.vankorno.txtfield"
-    compileSdk {
-        version = release(37)
-    }
+    compileSdk = 37
+    compileSdkMinor = 1
     
     defaultConfig {
         minSdk = 26

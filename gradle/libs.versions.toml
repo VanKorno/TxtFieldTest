@@ -1,14 +1,14 @@
 [versions]
-agp = "9.5.0"
-kotlin = "2.4.21"
-composeBom = "2026.09.00"
+agp = "9.5.3"
+kotlin = "2.5.0"
+composeBom = "2026.12.00"
 
 junit = "4.13.2"
 androidxJunit = "1.3.0"
 espressoCore = "3.7.0"
-testManifest = "1.12.1"
+testManifest = "1.13.1"
 
-vankornoCompose = "2.168"
+vankornoCompose = "2.217"
 
 
 [libraries]
